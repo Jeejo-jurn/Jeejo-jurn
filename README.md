@@ -29,6 +29,17 @@
 | 2026 | **Regional Pitching — Startup Thailand League 2026** (team Submarine Project)<br/>เข้าร่วม Regional Pitching โครงการ Startup Thailand League 2026 | NIA |
 | 2026 | **Outstanding Presentation Award — KU AI Pioneers: Forward Challenge**<br/>รางวัลข้อเสนอผลงานดีเด่น โครงการประกวด "ผู้กล้าท้า AI" | Kasetsart University |
 
+#### 📸 Gallery | ภาพผลงาน
+<p align="center">
+  <img src="images/activity-1.jpg" width="80%" alt="KU AI Pioneers presentation"/><br/>
+  <sub>Presenting at KU AI Pioneers: Forward Challenge · นำเสนอผลงานในโครงการ "ผู้กล้าท้า AI"</sub>
+</p>
+<p align="center">
+  <img src="images/ku-ai-pioneers.jpg" width="32%" alt="KU AI Pioneers certificate"/>
+  <img src="images/nsc-2026-finalist.jpg" width="32%" alt="NSC 2026 finalist certificate"/>
+  <img src="images/startup-thailand-league-2026.jpg" width="32%" alt="Startup Thailand League 2026 certificate"/>
+</p>
+
 ### 🚀 Featured projects | ผลงานเด่น
 | Project | What it is · รายละเอียด | Stack |
 |---|---|---|
