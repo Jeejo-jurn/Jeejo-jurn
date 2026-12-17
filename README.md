@@ -31,6 +31,11 @@
 
 #### 📸 Gallery | ภาพผลงาน
 <p align="center">
+  <img src="images/nsc-booth.jpg" height="320" alt="OSTEO-SCREEN booth at NSC 2026"/>
+  <img src="images/nsc-team.jpg" height="320" alt="OSTEO-SCREEN team at NSC 2026"/><br/>
+  <sub>OSTEO-SCREEN team at the NSC 2026 national finals · ทีม OSTEO-SCREEN ในรอบชิงชนะเลิศ NSC 2026</sub>
+</p>
+<p align="center">
   <img src="images/activity-1.jpg" width="80%" alt="KU AI Pioneers presentation"/><br/>
   <sub>Presenting at KU AI Pioneers: Forward Challenge · นำเสนอผลงานในโครงการ "ผู้กล้าท้า AI"</sub>
 </p>
