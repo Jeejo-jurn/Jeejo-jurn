@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <b>สวัสดีครับ ผมจี้โจ</b> — นิสิตวิทยาศาสตร์และเทคโนโลยีดิจิทัล ม.เกษตรศาสตร์ วิทยาเขตศรีราชา
+  <b>สวัสดีครับ ผมจี้โจ</b> — นิสิตคณะวิทยาศาสตร์ สาขาวิทยาการและเทคโนโลยีดิจิทัล ม.เกษตรศาสตร์ วิทยาเขตศรีราชา
 </p>
 
 <p align="center">
@@ -20,7 +20,8 @@
 
 ```ts
 const jeejo = {
-  role:      "Year 3 · Digital Science & Technology @ KU Sriracha",
+  role:      "Year 3 · Faculty of Science, Digital Science & Technology @ KU Sriracha",
+  major_th:  "คณะวิทยาศาสตร์ สาขาวิทยาการและเทคโนโลยีดิจิทัล",
   focus:     ["Edge AI (Jetson Nano)", "Computer Vision", "Full-stack Web & Mobile"],
   building:  ["NIN-FACENet", "OSTEO-SCREEN", "Matchanu Sensing Pod"],
   status:    "🌱 Looking for a 1-year internship · กำลังหาที่ฝึกงาน 1 ปี",
