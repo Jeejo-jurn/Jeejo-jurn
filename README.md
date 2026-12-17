@@ -83,10 +83,10 @@ const jeejo = {
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jeejo-jurn&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=BD00FF&text_color=E6EDF3&ring_color=00F5FF" />
-  <img height="170" src="https://streak-stats.demolab.com?user=Jeejo-jurn&hide_border=true&background=0D1117&ring=BD00FF&fire=00F5FF&currStreakLabel=00F5FF&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeejo-jurn&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=E6EDF3" />
 </p>
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jeejo-jurn&bg_color=0D1117&color=E6EDF3&line=00F5FF&point=BD00FF&area=true&area_color=5B0EEB&hide_border=true" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Jeejo-jurn&hide_border=true&background=0D1117&ring=BD00FF&fire=00F5FF&currStreakLabel=00F5FF&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00F5FF,55:5B0EEB,100:0D1117&section=footer" width="100%"/>
