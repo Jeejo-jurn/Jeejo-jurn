@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="mailto:jeejo.j@ku.th"><img src="https://img.shields.io/badge/jeejo.j@ku.th-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5FF"/></a>
+  <img src="https://img.shields.io/badge/%F0%9F%93%B1_082--980--7531-0D1117?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Kasetsart_University-0D1117?style=for-the-badge&logo=googlescholar&logoColor=BD00FF"/>
   <img src="https://img.shields.io/badge/NSC_2026-Finalist-0D1117?style=for-the-badge&labelColor=5B0EEB&color=0D1117"/>
   <img src="https://komarev.com/ghpvc/?username=Jeejo-jurn&style=for-the-badge&color=5B0EEB&label=PROFILE+VIEWS"/>
