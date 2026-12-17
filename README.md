@@ -67,9 +67,12 @@ const jeejo = {
 
 ## `> cat stack.json`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,fastapi,nodejs,express,react,ts,js,mysql,postgres,redis,docker,linux,git&perline=15&theme=dark" />
-</p>
+| Category · หมวด | Tools | Used for · ใช้ทำอะไร |
+|---|:---:|---|
+| 🤖 **AI & Computer Vision**<br/>AI และประมวลผลภาพ | <img src="https://skillicons.dev/icons?i=python,pytorch,opencv&theme=dark" height="40"/><br/><sub>Python · PyTorch · OpenCV</sub> | Train models & process camera images (OSTEO-SCREEN, NIN-FACENet)<br/>เทรนโมเดล AI และประมวลผลภาพจากกล้อง |
+| 🌐 **Web & API**<br/>พัฒนาเว็บและ API | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,react,ts,js&theme=dark" height="40"/><br/><sub>FastAPI · Node.js · Express · React · TypeScript · JavaScript</sub> | Backends, REST APIs, web & mobile frontends<br/>ทำ Backend, API และหน้าเว็บ/แอปมือถือ |
+| 🗄️ **Databases**<br/>ฐานข้อมูล | <img src="https://skillicons.dev/icons?i=mysql,postgres,redis&theme=dark" height="40"/><br/><sub>MySQL/MariaDB · PostgreSQL · Redis</sub> | Store app data; Redis as the AI task queue<br/>เก็บข้อมูลระบบ และใช้ Redis เป็นคิวงานประมวลผล AI |
+| 🛠️ **DevOps & Tools**<br/>เครื่องมือ DevOps | <img src="https://skillicons.dev/icons?i=docker,linux,git&theme=dark" height="40"/><br/><sub>Docker · Linux · Git</sub> | Containers, Jetson Nano (Ubuntu), version control<br/>Deploy ระบบ, ใช้งาน Jetson Nano และจัดการโค้ด |
 
 <details>
 <summary><b>📚 Relevant coursework · วิชาที่เรียน</b> <sub>(⏳ = in progress)</sub></summary>
