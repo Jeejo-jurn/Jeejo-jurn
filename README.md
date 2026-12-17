@@ -43,8 +43,8 @@ const jeejo = {
 <summary><b>📸 Gallery · ภาพผลงาน</b></summary>
 <br/>
 <p align="center">
-  <img src="images/ai-bootcamp-award.jpg" width="49%" alt="Rising Star Award at Practical AI Bootcamp 2026"/>
-  <img src="images/ai-bootcamp-team.jpg" width="49%" alt="Practical AI Bootcamp 2026 group photo"/><br/>
+  <img src="images/_DSC7743.JPG" width="49%" alt="Rising Star Award at Practical AI Bootcamp 2026"/>
+  <img src="images/_DSC7752.JPG" width="49%" alt="Practical AI Bootcamp 2026 group photo"/><br/>
   <sub>4th Runner-Up · Rising Star Award at Build Your Future: Practical AI Bootcamp 2026 · รับรางวัล Rising Star ในโครงการ Practical AI Bootcamp</sub>
 </p>
 <p align="center">
