@@ -31,6 +31,13 @@
 | [**SmartQ-V1**](https://github.com/Jeejo-jurn/SmartQ-V1) | Queue management web app<br/>เว็บแอประบบจัดการคิว | JavaScript |
 | [**InternetProgramming-Lab**](https://github.com/Jeejo-jurn/InternetProgramming-Lab) | Internet programming coursework<br/>งานแล็บวิชา Internet Programming | TypeScript |
 
+### 📚 Relevant coursework | วิชาที่เรียน
+> B.S. Digital Science and Technology, Kasetsart University Sriracha (2024 – present) · ⏳ = in progress / กำลังเรียน
+
+- **AI & Data | AI และข้อมูล:** Introduction to Artificial Intelligence · Machine Learning ⏳ · Data Mining Technologies and Applications · Introduction to Data Science · Spreadsheet Program for Data Analytics
+- **Software Engineering | วิศวกรรมซอฟต์แวร์:** Object-Oriented Programming · Data Structures for Optimal Solutions · Business Program Design and Development · Information System Analysis and Design ⏳ · Software Testing and QA ⏳ · Software CI/CD ⏳
+- **Web, Database & Systems | เว็บ ฐานข้อมูล และระบบ:** Internet Programming · Internet Technology · Database System and Laboratory · Advanced Laboratory in Database ⏳ · Data Communication and Computer Network · Information Assurance and Security ⏳ · Human–Computer Interaction ⏳
+
 ### 🛠️ Tech stack | เครื่องมือที่ใช้
 <p>
   <img src="https://skillicons.dev/icons?i=python,pytorch,js,ts,react,nodejs,express,fastapi,mysql,postgres,redis,docker,linux,git,vscode&perline=15" />
