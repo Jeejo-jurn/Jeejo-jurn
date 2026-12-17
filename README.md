@@ -22,6 +22,13 @@
 - 🌱 Currently looking for a **1-year internship**  
   กำลังมองหาที่ **ฝึกงาน 1 ปี**
 
+### 🏆 Awards & Activities | รางวัลและกิจกรรม
+| Year | Award · รางวัล | Organizer |
+|---|---|---|
+| 2026 | **Finalist (Developer) — 28th National Software Contest (NSC 2026)** for OSTEO-SCREEN, Health/Disability/Elderly category<br/>ผ่านเข้ารอบชิงชนะเลิศ NSC ครั้งที่ 28 ในฐานะผู้พัฒนาโครงการระบบคัดกรองภาวะกระดูกพรุน | NSTDA & NRCT |
+| 2026 | **Regional Pitching — Startup Thailand League 2026** (team Submarine Project)<br/>เข้าร่วม Regional Pitching โครงการ Startup Thailand League 2026 | NIA |
+| 2026 | **Outstanding Presentation Award — KU AI Pioneers: Forward Challenge**<br/>รางวัลข้อเสนอผลงานดีเด่น โครงการประกวด "ผู้กล้าท้า AI" | Kasetsart University |
+
 ### 🚀 Featured projects | ผลงานเด่น
 | Project | What it is · รายละเอียด | Stack |
 |---|---|---|
