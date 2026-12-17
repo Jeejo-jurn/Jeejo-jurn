@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/%F0%9F%93%B1_082--980--7531-0D1117?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Kasetsart_University-0D1117?style=for-the-badge&logo=googlescholar&logoColor=BD00FF"/>
   <img src="https://img.shields.io/badge/NSC_2026-Finalist-0D1117?style=for-the-badge&labelColor=5B0EEB&color=0D1117"/>
+  <img src="https://img.shields.io/badge/AI_Bootcamp-Rising_Star-0D1117?style=for-the-badge&labelColor=00A3B4&color=0D1117"/>
   <img src="https://komarev.com/ghpvc/?username=Jeejo-jurn&style=for-the-badge&color=5B0EEB&label=PROFILE+VIEWS"/>
 </p>
 
@@ -33,6 +34,7 @@ const jeejo = {
 
 | Year | Award · รางวัล | Organizer |
 |:---:|---|:---:|
+| 2026 | 🌟 **4th Runner-Up · Rising Star Award — Build Your Future: Practical AI Bootcamp** (Intermediate Course, Nov 2026)<br/>รองชนะเลิศอันดับ 4 รางวัล Rising Star โครงการ Practical AI Bootcamp ระดับ Intermediate | AMEICC × SAKURA internet |
 | 2026 | 🏆 **Finalist (Developer) — 28th National Software Contest (NSC 2026)** · OSTEO-SCREEN, Health/Disability/Elderly category<br/>ผ่านเข้ารอบชิงชนะเลิศ NSC ครั้งที่ 28 ในฐานะผู้พัฒนาโครงการระบบคัดกรองภาวะกระดูกพรุน | NSTDA & NRCT |
 | 2026 | 🚀 **Regional Pitching — Startup Thailand League 2026** (team Submarine Project)<br/>เข้าร่วม Regional Pitching โครงการ Startup Thailand League 2026 | NIA |
 | 2026 | 🥇 **Outstanding Presentation Award — KU AI Pioneers: Forward Challenge**<br/>รางวัลข้อเสนอผลงานดีเด่น โครงการประกวด "ผู้กล้าท้า AI" | Kasetsart University |
@@ -40,6 +42,11 @@ const jeejo = {
 <details open>
 <summary><b>📸 Gallery · ภาพผลงาน</b></summary>
 <br/>
+<p align="center">
+  <img src="images/ai-bootcamp-award.jpg" width="49%" alt="Rising Star Award at Practical AI Bootcamp 2026"/>
+  <img src="images/ai-bootcamp-team.jpg" width="49%" alt="Practical AI Bootcamp 2026 group photo"/><br/>
+  <sub>4th Runner-Up · Rising Star Award at Build Your Future: Practical AI Bootcamp 2026 · รับรางวัล Rising Star ในโครงการ Practical AI Bootcamp</sub>
+</p>
 <p align="center">
   <img src="images/nsc-booth.jpg" height="320" alt="OSTEO-SCREEN booth at NSC 2026"/>
   <img src="images/nsc-team.jpg" height="320" alt="OSTEO-SCREEN team at NSC 2026"/><br/>
